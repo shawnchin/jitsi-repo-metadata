@@ -1,6 +1,17 @@
 {
   "repo": "jitsi/jitsi-meet",
   "versions": [
+    11574,
+    11573,
+    11572,
+    11571,
+    11570,
+    11569,
+    11568,
+    11567,
+    11566,
+    11565,
+    11564,
     11563,
     11562,
     11561,
@@ -27792,6 +27803,50 @@
     "11563": {
       "commit": "f6e06d3a325e94035a618c3799b7e80ddfeff913",
       "tag": "jitsi-meet_11563"
+    },
+    "11564": {
+      "commit": "f6e06d3a325e94035a618c3799b7e80ddfeff913",
+      "tag": "jitsi-meet_11564"
+    },
+    "11565": {
+      "commit": "792da15e7afb253cf43d011437da1eaad1979e62",
+      "tag": "jitsi-meet_11565"
+    },
+    "11566": {
+      "commit": "36f2f078557aef29379ea3f842ee6becaabd51a9",
+      "tag": "jitsi-meet_11566"
+    },
+    "11567": {
+      "commit": "92d008af12b7298d4041e2dfab27144faecdab47",
+      "tag": "jitsi-meet_11567"
+    },
+    "11568": {
+      "commit": "c16384dfa89998f96c8476191a982d61addf300d",
+      "tag": "jitsi-meet_11568"
+    },
+    "11569": {
+      "commit": "c16384dfa89998f96c8476191a982d61addf300d",
+      "tag": "jitsi-meet_11569"
+    },
+    "11570": {
+      "commit": "9def4c29a6f2947512b7b6b840ec708ae8aae0f3",
+      "tag": "jitsi-meet_11570"
+    },
+    "11571": {
+      "commit": "9def4c29a6f2947512b7b6b840ec708ae8aae0f3",
+      "tag": "jitsi-meet_11571"
+    },
+    "11572": {
+      "commit": "9def4c29a6f2947512b7b6b840ec708ae8aae0f3",
+      "tag": "jitsi-meet_11572"
+    },
+    "11573": {
+      "commit": "e24acfd7ad5878fe2ea53a37c13c2337e14a488c",
+      "tag": "jitsi-meet_11573"
+    },
+    "11574": {
+      "commit": "9d1eb894bdb97ac0d9e9da7951566564e4d44a56",
+      "tag": "jitsi-meet_11574"
     }
   }
 }
