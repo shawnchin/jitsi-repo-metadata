@@ -1,6 +1,13 @@
 {
   "repo": "jitsi/jicofo",
   "versions": [
+    11596,
+    11595,
+    11594,
+    11593,
+    11592,
+    11591,
+    11590,
     11589,
     11588,
     11587,
@@ -27922,6 +27929,34 @@
     "11589": {
       "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
       "tag": "jitsi-meet_11589"
+    },
+    "11590": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11590"
+    },
+    "11591": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11591"
+    },
+    "11592": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11592"
+    },
+    "11593": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11593"
+    },
+    "11594": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11594"
+    },
+    "11595": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11595"
+    },
+    "11596": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11596"
     }
   }
 }
