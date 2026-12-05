@@ -1,5 +1,44 @@
 [
   {
+    "version": "2.0.11599-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-378-g86cde00c5-1",
+      "jicofo": "1.0-1244-1",
+      "jitsi-meet-web": "1.0.9711-1",
+      "jitsi-meet-web-config": "1.0.9711-1",
+      "jitsi-meet-prosody": "1.0.9711-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9711-1"
+    }
+  },
+  {
+    "version": "2.0.11598-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-378-g86cde00c5-1",
+      "jicofo": "1.0-1244-1",
+      "jitsi-meet-web": "1.0.9710-1",
+      "jitsi-meet-web-config": "1.0.9710-1",
+      "jitsi-meet-prosody": "1.0.9710-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9710-1"
+    }
+  },
+  {
+    "version": "2.0.11597-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-378-g86cde00c5-1",
+      "jicofo": "1.0-1244-1",
+      "jitsi-meet-web": "1.0.9709-1",
+      "jitsi-meet-web-config": "1.0.9709-1",
+      "jitsi-meet-prosody": "1.0.9709-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9709-1"
+    }
+  },
+  {
     "version": "2.0.11596-1",
     "deps": {
       "jitsi-videobridge2": "2.3-378-g86cde00c5-1",
@@ -2571,45 +2610,6 @@
     },
     "recommends": {
       "jitsi-meet-turnserver": "1.0.9559-1"
-    }
-  },
-  {
-    "version": "2.0.11398-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-343-gbe5ea7f32-1",
-      "jicofo": "1.0-1218-1",
-      "jitsi-meet-web": "1.0.9559-1",
-      "jitsi-meet-web-config": "1.0.9559-1",
-      "jitsi-meet-prosody": "1.0.9559-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9559-1"
-    }
-  },
-  {
-    "version": "2.0.11397-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-343-gbe5ea7f32-1",
-      "jicofo": "1.0-1218-1",
-      "jitsi-meet-web": "1.0.9558-1",
-      "jitsi-meet-web-config": "1.0.9558-1",
-      "jitsi-meet-prosody": "1.0.9558-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9558-1"
-    }
-  },
-  {
-    "version": "2.0.11396-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-343-gbe5ea7f32-1",
-      "jicofo": "1.0-1218-1",
-      "jitsi-meet-web": "1.0.9557-1",
-      "jitsi-meet-web-config": "1.0.9557-1",
-      "jitsi-meet-prosody": "1.0.9557-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9557-1"
     }
   }
 ]
