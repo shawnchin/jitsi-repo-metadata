@@ -1,6 +1,8 @@
 {
   "repo": "jitsi/jicofo",
   "versions": [
+    11612,
+    11611,
     11610,
     11609,
     11608,
@@ -28027,6 +28029,14 @@
     "11610": {
       "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
       "tag": "jitsi-meet_11610"
+    },
+    "11611": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11611"
+    },
+    "11612": {
+      "commit": "f699e0c929ba59b9a287c8c9bbd2e05641211189",
+      "tag": "jitsi-meet_11612"
     }
   }
 }
