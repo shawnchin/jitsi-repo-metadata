@@ -1,6 +1,13 @@
 {
   "repo": "jitsi/jitsi-meet",
   "versions": [
+    11619,
+    11618,
+    11617,
+    11616,
+    11615,
+    11614,
+    11613,
     11612,
     11611,
     11610,
@@ -28037,6 +28044,34 @@
     "11612": {
       "commit": "f11afd259d1e31c1efb9ec3e4b9a7b0b5510f3d2",
       "tag": "jitsi-meet_11612"
+    },
+    "11613": {
+      "commit": "78cf40ed2b11e87bf4903622c849db906d58d292",
+      "tag": "jitsi-meet_11613"
+    },
+    "11614": {
+      "commit": "45f4ce32efaee5235d52cc2e92418802c6a6d715",
+      "tag": "jitsi-meet_11614"
+    },
+    "11615": {
+      "commit": "312c270aa5e620435f6e9db5a880511cc9c42898",
+      "tag": "jitsi-meet_11615"
+    },
+    "11616": {
+      "commit": "312c270aa5e620435f6e9db5a880511cc9c42898",
+      "tag": "jitsi-meet_11616"
+    },
+    "11617": {
+      "commit": "312c270aa5e620435f6e9db5a880511cc9c42898",
+      "tag": "jitsi-meet_11617"
+    },
+    "11618": {
+      "commit": "c98d569e515f3fc0113ffb5147099e599a46aecc",
+      "tag": "jitsi-meet_11618"
+    },
+    "11619": {
+      "commit": "c98d569e515f3fc0113ffb5147099e599a46aecc",
+      "tag": "jitsi-meet_11619"
     }
   }
 }
