@@ -1,5 +1,96 @@
 [
   {
+    "version": "2.0.11626-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
+      "jicofo": "1.0-1246-1",
+      "jitsi-meet-web": "1.0.9733-1",
+      "jitsi-meet-web-config": "1.0.9733-1",
+      "jitsi-meet-prosody": "1.0.9733-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9733-1"
+    }
+  },
+  {
+    "version": "2.0.11625-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
+      "jicofo": "1.0-1246-1",
+      "jitsi-meet-web": "1.0.9732-1",
+      "jitsi-meet-web-config": "1.0.9732-1",
+      "jitsi-meet-prosody": "1.0.9732-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9732-1"
+    }
+  },
+  {
+    "version": "2.0.11624-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
+      "jicofo": "1.0-1246-1",
+      "jitsi-meet-web": "1.0.9731-1",
+      "jitsi-meet-web-config": "1.0.9731-1",
+      "jitsi-meet-prosody": "1.0.9731-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9731-1"
+    }
+  },
+  {
+    "version": "2.0.11623-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
+      "jicofo": "1.0-1246-1",
+      "jitsi-meet-web": "1.0.9730-1",
+      "jitsi-meet-web-config": "1.0.9730-1",
+      "jitsi-meet-prosody": "1.0.9730-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9730-1"
+    }
+  },
+  {
+    "version": "2.0.11622-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
+      "jicofo": "1.0-1246-1",
+      "jitsi-meet-web": "1.0.9729-1",
+      "jitsi-meet-web-config": "1.0.9729-1",
+      "jitsi-meet-prosody": "1.0.9729-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9729-1"
+    }
+  },
+  {
+    "version": "2.0.11621-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
+      "jicofo": "1.0-1246-1",
+      "jitsi-meet-web": "1.0.9728-1",
+      "jitsi-meet-web-config": "1.0.9728-1",
+      "jitsi-meet-prosody": "1.0.9728-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9728-1"
+    }
+  },
+  {
+    "version": "2.0.11620-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
+      "jicofo": "1.0-1246-1",
+      "jitsi-meet-web": "1.0.9727-1",
+      "jitsi-meet-web-config": "1.0.9727-1",
+      "jitsi-meet-prosody": "1.0.9727-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9727-1"
+    }
+  },
+  {
     "version": "2.0.11619-1",
     "deps": {
       "jitsi-videobridge2": "2.3-382-gb0b4501b9-1",
@@ -2519,97 +2610,6 @@
     },
     "recommends": {
       "jitsi-meet-turnserver": "1.0.9578-1"
-    }
-  },
-  {
-    "version": "2.0.11425-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-350-g2bfa5b42f-1",
-      "jicofo": "1.0-1222-1",
-      "jitsi-meet-web": "1.0.9578-1",
-      "jitsi-meet-web-config": "1.0.9578-1",
-      "jitsi-meet-prosody": "1.0.9578-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9578-1"
-    }
-  },
-  {
-    "version": "2.0.11424-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-350-g2bfa5b42f-1",
-      "jicofo": "1.0-1222-1",
-      "jitsi-meet-web": "1.0.9577-1",
-      "jitsi-meet-web-config": "1.0.9577-1",
-      "jitsi-meet-prosody": "1.0.9577-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9577-1"
-    }
-  },
-  {
-    "version": "2.0.11423-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-350-g2bfa5b42f-1",
-      "jicofo": "1.0-1222-1",
-      "jitsi-meet-web": "1.0.9576-1",
-      "jitsi-meet-web-config": "1.0.9576-1",
-      "jitsi-meet-prosody": "1.0.9576-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9576-1"
-    }
-  },
-  {
-    "version": "2.0.11422-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-349-g8ba81be83-1",
-      "jicofo": "1.0-1222-1",
-      "jitsi-meet-web": "1.0.9576-1",
-      "jitsi-meet-web-config": "1.0.9576-1",
-      "jitsi-meet-prosody": "1.0.9576-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9576-1"
-    }
-  },
-  {
-    "version": "2.0.11421-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-349-g8ba81be83-1",
-      "jicofo": "1.0-1222-1",
-      "jitsi-meet-web": "1.0.9575-1",
-      "jitsi-meet-web-config": "1.0.9575-1",
-      "jitsi-meet-prosody": "1.0.9575-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9575-1"
-    }
-  },
-  {
-    "version": "2.0.11420-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-349-g8ba81be83-1",
-      "jicofo": "1.0-1222-1",
-      "jitsi-meet-web": "1.0.9574-1",
-      "jitsi-meet-web-config": "1.0.9574-1",
-      "jitsi-meet-prosody": "1.0.9574-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9574-1"
-    }
-  },
-  {
-    "version": "2.0.11419-1",
-    "deps": {
-      "jitsi-videobridge2": "2.3-349-g8ba81be83-1",
-      "jicofo": "1.0-1222-1",
-      "jitsi-meet-web": "1.0.9573-1",
-      "jitsi-meet-web-config": "1.0.9573-1",
-      "jitsi-meet-prosody": "1.0.9573-1"
-    },
-    "recommends": {
-      "jitsi-meet-turnserver": "1.0.9573-1"
     }
   }
 ]
