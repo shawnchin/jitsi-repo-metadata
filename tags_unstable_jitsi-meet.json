@@ -1,6 +1,7 @@
 {
   "repo": "jitsi/jitsi-meet",
   "versions": [
+    11657,
     11656,
     11655,
     11654,
@@ -28257,6 +28258,10 @@
     "11656": {
       "commit": "8ee060984ddbaa052f67cdb6b3bc0c5edb542001",
       "tag": "jitsi-meet_11656"
+    },
+    "11657": {
+      "commit": "579e2d4d0015b67666e83edf2cd2eed19f8ab297",
+      "tag": "jitsi-meet_11657"
     }
   }
 }
