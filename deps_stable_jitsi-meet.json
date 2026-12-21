@@ -1,5 +1,18 @@
 [
   {
+    "version": "2.0.11653-1",
+    "deps": {
+      "jitsi-videobridge2": "2.3-388-g12f06af94-1",
+      "jicofo": "1.0-1251-1",
+      "jitsi-meet-web": "1.0.9754-1",
+      "jitsi-meet-web-config": "1.0.9754-1",
+      "jitsi-meet-prosody": "1.0.9754-1"
+    },
+    "recommends": {
+      "jitsi-meet-turnserver": "1.0.9754-1"
+    }
+  },
+  {
     "version": "2.0.11509-1",
     "deps": {
       "jitsi-videobridge2": "2.3-358-gf8efaa72c-1",
